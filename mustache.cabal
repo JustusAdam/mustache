@@ -18,7 +18,7 @@ homepage:       https://github.com/JustusAdam/mustache#readme
 bug-reports:    https://github.com/JustusAdam/mustache/issues
 author:         Justus Adam
 maintainer:     dev@justus.science
-copyright:      (c) 2015 - 2022 Justus Adam
+copyright:      (c) 2015 - 2025 Justus Adam
 license:        BSD3
 license-file:   LICENSE
 build-type:     Simple
